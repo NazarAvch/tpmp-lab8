@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>imageName</key>
+		<string>book1</string>
+		<key>description</key>
+		<string>Роман-эпопея о войне 1812 года</string>
+		<key>author</key>
+		<string>Лев Толстой</string>
+		<key>title</key>
+		<string>Война и мир</string>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>Преступление и наказание</string>
+		<key>author</key>
+		<string>Федор Достоевский</string>
+		<key>description</key>
+		<string>Психологический роман о студенте Раскольникове</string>
+		<key>imageName</key>
+		<string>book2</string>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>1984</string>
+		<key>author</key>
+		<string>Джордж Оруэлл</string>
+		<key>description</key>
+		<string>Антиутопия о тоталитарном обществе</string>
+		<key>imageName</key>
+		<string>book3</string>
+	</dict>
+</array>
+</plist>
